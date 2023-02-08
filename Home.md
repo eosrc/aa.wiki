@@ -1,1 +1,1 @@
-Welcome to the aa wiki!
+Welcome to the After Aquinas wiki!
